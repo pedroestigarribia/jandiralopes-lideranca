@@ -37,7 +37,7 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": "LocalBusiness",
         "@id": "https://ametreinamentos.com.br/#organization",
         "name": "Ametreinamentos",
         "url": "https://ametreinamentos.com.br/",
@@ -114,6 +114,63 @@
         "provider": { "@id": "https://ametreinamentos.com.br/#organization" },
         "areaServed": ["Brasil", "Exterior"],
         "audience": { "@type": "BusinessAudience", "audienceType": "Empresas, lideranças e equipes" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ametreinamentos.com.br/#faq",
+        "isPartOf": {
+          "@id": "https://ametreinamentos.com.br/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Vocês atendem online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O atendimento online está disponível para empresas de todo o Brasil e do exterior. Projetos presenciais podem ser avaliados sob consulta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Atendem empresas fora do RJ e fora do Brasil?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. A Ametreinamentos atende empresas de todo o Brasil e do exterior online. Para encontros presenciais, consulte a disponibilidade para a sua cidade ou país."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês atendem presencialmente fora do Rio de Janeiro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Atendemos presencialmente em outros estados e também fora do Brasil. Fora do Rio de Janeiro e Grande Rio, os custos de deslocamento e hospedagem entram na proposta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fazem trabalho com escolas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O escopo é avaliado conforme a instituição, o público e os objetivos informados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto tempo dura um treinamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A duração é definida conforme o tema, o público e os objetivos do projeto, e é informada na proposta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como solicitar uma proposta para minha empresa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Preencha o formulário com os dados da empresa e a necessidade que deseja trabalhar. O site prepara uma mensagem para você revisar e, se quiser, enviar pelo WhatsApp."
+            }
+          }
+        ]
       }
     ]
   }
@@ -1319,7 +1376,7 @@
     <section class="section section--dark" id="empresas" data-section="empresas">
       <div class="container company-grid"><div class="company-copy"><p class="eyebrow">Para empresas</p><h2 class="section-title section-title--compact">Um projeto alinhado à realidade da sua equipe.</h2><p class="lead">Conte para a Ametreinamentos quais competências sua empresa deseja desenvolver. Os conteúdos e o formato são definidos conforme a necessidade de cada projeto.</p>
         <div class="topic-cloud" aria-label="Temas de treinamento"><span>Liderança</span><span>Comunicação e oratória</span><span>Inteligência emocional</span><span>Gestão de conflitos</span><span>Delegação e feedback</span><span>Tempo e produtividade</span><span>Estresse e qualidade de vida</span><span>Trabalho em equipe</span><span>Perfil comportamental e DISC</span><span>Atendimento e vendas</span><span>Competências socioemocionais</span></div></div>
-        <form class="form-panel js-whatsapp-form" id="formulario-empresa" data-form-type="empresarial" novalidate><h3>Solicitar proposta</h3><p>Preencha os dados para preparar uma mensagem. Você poderá revisá-la e decidir se deseja enviá-la no WhatsApp.</p><div class="form-grid">
+        <form class="form-panel js-whatsapp-form" id="formulario-empresa" data-form-type="empresarial" novalidate><h3>Solicitar proposta</h3><p>Todos os campos são obrigatórios, exceto o cargo. Você poderá revisar a mensagem e decidir se deseja enviá-la no WhatsApp.</p><div class="form-grid">
           <div class="field"><label for="empresaNome">Nome</label><input id="empresaNome" name="Nome" autocomplete="name" required><div class="field-error" aria-live="polite"></div></div>
           <div class="field"><label for="empresaEmpresa">Empresa</label><input id="empresaEmpresa" name="Empresa" autocomplete="organization" required><div class="field-error" aria-live="polite"></div></div>
           <div class="field"><label for="empresaCargo">Cargo (opcional)</label><input id="empresaCargo" name="Cargo" autocomplete="organization-title"><div class="field-error" aria-live="polite"></div></div>
@@ -1382,9 +1439,10 @@
 
 
     <section class="section section--white" id="faq" data-section="faq"><div class="container faq-grid"><div class="faq-copy"><p class="eyebrow">Perguntas frequentes</p><h2 class="section-title">Informações para começar.</h2></div><div class="faq-list">
-      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1"><span>O atendimento da Ametreinamentos é online?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-1" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. O atendimento online está disponível para empresas de todo o Brasil e do exterior. Projetos presenciais podem ser avaliados sob consulta.</div></div></article>
-      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2"><span>A Ametreinamentos atende presencialmente fora do Rio de Janeiro?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-2" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. Atendemos presencialmente em outros estados e também fora do Brasil. Fora do Rio de Janeiro e Grande Rio, os custos de deslocamento e hospedagem entram na proposta.</div></div></article>
-      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3"><span>A Ametreinamentos desenvolve projetos para escolas?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-3" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. O escopo é avaliado conforme a instituição, o público e os objetivos informados.</div></div></article>
+      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1"><span>Vocês atendem online?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-1" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. O atendimento online está disponível para empresas de todo o Brasil e do exterior. Projetos presenciais podem ser avaliados sob consulta.</div></div></article>
+      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-6"><span>Atendem empresas fora do RJ e fora do Brasil?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-6" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. A Ametreinamentos atende empresas de todo o Brasil e do exterior online. Para encontros presenciais, consulte a disponibilidade para a sua cidade ou país.</div></div></article>
+      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2"><span>Vocês atendem presencialmente fora do Rio de Janeiro?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-2" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. Atendemos presencialmente em outros estados e também fora do Brasil. Fora do Rio de Janeiro e Grande Rio, os custos de deslocamento e hospedagem entram na proposta.</div></div></article>
+      <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3"><span>Fazem trabalho com escolas?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-3" role="region" aria-hidden="true"><div class="faq-answer__inner">Sim. O escopo é avaliado conforme a instituição, o público e os objetivos informados.</div></div></article>
       <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4"><span>Quanto tempo dura um treinamento?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-4" role="region" aria-hidden="true"><div class="faq-answer__inner">A duração é definida conforme o tema, o público e os objetivos do projeto, e é informada na proposta.</div></div></article>
       <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-5"><span>Como solicitar uma proposta para minha empresa?</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer" id="faq-5" role="region" aria-hidden="true"><div class="faq-answer__inner">Preencha o formulário com os dados da empresa e a necessidade que deseja trabalhar. O site prepara uma mensagem para você revisar e, se quiser, enviar pelo WhatsApp.</div></div></article>
     </div></div></div></section>
@@ -1427,7 +1485,6 @@
             <li><a href="tel:+5521986681680">+55 21 98668-1680</a></li>
             <li><a href="https://www.instagram.com/jandiralopes.oficial/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li><a href="https://www.linkedin.com/in/jandira-lopes-a64ba9141/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://chat.whatsapp.com/LHcDV1MT3iTD4VYDFnWtwn" target="_blank" rel="noopener noreferrer">Comunidade no WhatsApp</a></li>
             <li><a href="https://revista.editoradoleste.com.br/" target="_blank" rel="noopener noreferrer">Banca digital · Editora do Leste</a></li>
           </ul>
         </div>
